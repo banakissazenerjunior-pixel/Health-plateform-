@@ -1,0 +1,10 @@
+{
+  "name": "healthplatform-cloudflare",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Health Platform : Worker Cloudflare + D1 + Firebase Auth",
+  "scripts": {
+    "build": "node scripts/build-assets.js",
+    "test": "node --test"
+  }
+}

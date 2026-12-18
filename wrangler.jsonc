@@ -1,0 +1,11 @@
+{
+  // Utile seulement si tu déploies un jour avec la ligne de commande (wrangler deploy).
+  // Sans ordinateur, le déploiement est fait via l'API Cloudflare (voir le README).
+  "name": "healthplatform",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "d1_databases": [
+    { "binding": "DB", "database_name": "healthplatform-db", "database_id": "e2466261-36e6-4ec6-9476-0dd77f71bb34" }
+  ],
+  "vars": { "FIREBASE_PROJECT_ID": "REMPLACER-PAR-TON-ID-DE-PROJET-FIREBASE" }
+}
