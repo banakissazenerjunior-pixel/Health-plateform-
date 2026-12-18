@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Recherchez des médicaments, trouvez des pharmacies et consultez des professionnels de santé avec Health Platform.">
+
+    <title>Pharmacies et Santé | Health Platform</title>
+
+    <link rel="stylesheet" href="style.css">
+    <meta name="theme-color" content="#102A43">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23087E8B'/%3E%3Cpath d='M26 14h12v12h12v12H38v12H26V38H14V26h12z' fill='white'/%3E%3C/svg%3E">
+</head>
+
+<body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container header-content">
+
+            <a href="index.html" class="logo">
+                HEALTH <span>PLATFORM</span>
+            </a>
+
+            <button type="button" class="menu-toggle" id="menuToggle"
+                aria-label="Ouvrir le menu" aria-expanded="false"
+                aria-controls="navigation">
+                ☰
+            </button>
+
+            <nav class="navigation" id="navigation" aria-label="Navigation principale">
+                <a href="index.html">Accueil</a>
+                <a href="assistant.html">Assistant IA</a>
+                <a href="medecins.html">Médecins</a>
+                <a href="pharmacies.html">Pharmacies</a>
+                <a href="etablissements.html">Médicaments</a>
+                <a href="suivi.html">Mon suivi</a>
+
+                <a href="connexion.html" class="btn-login">Connexion</a>
+                <a href="inscription.html" class="btn-primary">Créer un compte</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main id="contenu">
+
+
+    <!-- HERO -->
+    <section class="health-hero">
+
+        <div class="container">
+
+            <span class="section-tag">
+                Votre santé, plus accessible
+            </span>
+
+            <h1>
+                Trouvez vos médicaments et
+                accédez aux soins plus facilement.
+            </h1>
+
+            <p>
+                Découvrez les pharmacies, consultez leurs catalogues,
+                vérifiez la disponibilité des médicaments et échangez
+                directement avec les professionnels de santé.
+            </p>
+
+            <div class="hero-actions">
+
+                <a href="#medicine-search" class="primary-btn">
+                    Rechercher un médicament
+                </a>
+
+                <a href="#pharmacy-list" class="secondary-btn">
+                    Trouver une pharmacie
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MEDICINE SEARCH -->
+    <section class="medicine-search-section"
+        id="medicine-search">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span class="section-tag">
+                    Recherche de médicaments
+                </span>
+
+                <h2>
+                    Quel médicament recherchez-vous ?
+                </h2>
+
+                <p>
+                    Recherchez un médicament et découvrez
+                    les pharmacies qui le référencent.
+                </p>
+
+            </div>
+
+            <form class="medicine-search-form"
+                id="medicineSearchForm">
+
+                <div class="form-group">
+
+                    <label for="medicineName">
+                        Nom du médicament
+                    </label>
+
+                    <input
+                        type="text"
+                        id="medicineName"
+                        placeholder="Ex : Paracétamol..."
+                    >
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="medicineCity">
+                        Ville
+                    </label>
+
+                    <select id="medicineCity">
+
+                        <option value="">
+                            Toutes les villes
+                        </option>
+
+                        <option value="libreville">
+                            Libreville
+                        </option>
+
+                        <option value="owendo">
+                            Owendo
+                        </option>
+
+                        <option value="akanda">
+                            Akanda
+                        </option>
+
+                        <option value="port-gentil">
+                            Port-Gentil
+                        </option>
+
+                        <option value="franceville">
+                            Franceville
+                        </option>
+
+                        <option value="oyem">
+                            Oyem
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <button type="submit" class="primary-btn">
+                    Rechercher
+                </button>
+
+            </form>
+
+            <div id="medicineResults"
+                class="medicine-results">
+
+                <!-- Résultats des médicaments -->
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PHARMACY CATEGORIES -->
+    <section class="pharmacy-services-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span class="section-tag">
+                    Nos services
+                </span>
+
+                <h2>
+                    Tout ce dont vous avez besoin
+                </h2>
+
+            </div>
+
+            <div class="category-grid">
+
+                <article class="category-card">
+
+                    <div class="category-icon">
+                        💊
+                    </div>
+
+                    <h3>
+                        Catalogue de médicaments
+                    </h3>
+
+                    <p>
+                        Consultez les médicaments référencés
+                        par les pharmacies.
+                    </p>
+
+                </article>
+
+
+                <article class="category-card">
+
+                    <div class="category-icon">
+                        🏥
+                    </div>
+
+                    <h3>
+                        Pharmacies
+                    </h3>
+
+                    <p>
+                        Trouvez une pharmacie et consultez
+                        ses informations.
+                    </p>
+
+                </article>
+
+
+                <article class="category-card">
+
+                    <div class="category-icon">
+                        👨‍⚕️
+                    </div>
+
+                    <h3>
+                        Professionnels de santé
+                    </h3>
+
+                    <p>
+                        Découvrez les professionnels
+                        exerçant dans les pharmacies.
+                    </p>
+
+                </article>
+
+
+                <article class="category-card">
+
+                    <div class="category-icon">
+                        📹
+                    </div>
+
+                    <h3>
+                        Téléconsultation
+                    </h3>
+
+                    <p>
+                        Prenez rendez-vous et consultez
+                        un professionnel à distance.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PHARMACIES -->
+    <section class="pharmacy-list-section"
+        id="pharmacy-list">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span class="section-tag">
+                    Annuaire des pharmacies
+                </span>
+
+                <h2>
+                    Trouvez votre pharmacie
+                </h2>
+
+                <p>
+                    Découvrez les pharmacies référencées
+                    sur Health Platform.
+                </p>
+
+            </div>
+
+            <div class="pharmacy-filters">
+
+                <div class="form-group">
+
+                    <label for="pharmacySearch">
+                        Nom de la pharmacie
+                    </label>
+
+                    <input
+                        type="text"
+                        id="pharmacySearch"
+                        placeholder="Rechercher une pharmacie..."
+                    >
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="pharmacyCity">
+                        Ville
+                    </label>
+
+                    <select id="pharmacyCity">
+
+                        <option value="">
+                            Toutes les villes
+                        </option>
+
+                        <option value="libreville">
+                            Libreville
+                        </option>
+
+                        <option value="owendo">
+                            Owendo
+                        </option>
+
+                        <option value="akanda">
+                            Akanda
+                        </option>
+
+                        <option value="port-gentil">
+                            Port-Gentil
+                        </option>
+
+                        <option value="franceville">
+                            Franceville
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <div class="pharmacy-grid"
+                id="pharmacyGrid">
+
+                <!-- Les pharmacies seront chargées dynamiquement -->
+
+            </div>
+
+
+            <div class="empty-state"
+                id="pharmacyEmpty" hidden>
+
+                <div class="empty-icon">
+                    🏥
+                </div>
+
+                <h3>
+                    Aucune pharmacie trouvée
+                </h3>
+
+                <p>
+                    Essayez une autre recherche.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- HEALTH PROFESSIONALS -->
+    <section class="health-professionals-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span class="section-tag">
+                    Professionnels de santé
+                </span>
+
+                <h2>
+                    Consultez un professionnel de santé
+                </h2>
+
+                <p>
+                    Découvrez les professionnels rattachés
+                    aux pharmacies partenaires.
+                </p>
+
+            </div>
+
+
+            <div class="professional-grid"
+                id="professionalGrid">
+
+                <!-- Les professionnels seront chargés dynamiquement -->
+
+            </div>
+
+
+            <div class="empty-state"
+                id="professionalEmpty" hidden>
+
+                <div class="empty-icon">
+                    👨‍⚕️
+                </div>
+
+                <h3>
+                    Aucun professionnel disponible
+                </h3>
+
+                <p>
+                    Les profils des professionnels apparaîtront ici.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- TELECONSULTATION -->
+    <section class="teleconsultation-section">
+
+        <div class="container">
+
+            <div class="teleconsultation-content">
+
+                <div class="teleconsultation-text">
+
+                    <span class="section-tag">
+                        Santé à distance
+                    </span>
+
+                    <h2>
+                        Consultez un professionnel
+                        de santé depuis chez vous.
+                    </h2>
+
+                    <p>
+                        Prenez rendez-vous avec un professionnel
+                        de santé disponible sur Health Platform
+                        et bénéficiez d'une consultation vidéo
+                        à distance.
+                    </p>
+
+                    <ul>
+
+                        <li>
+                            Consultation sur rendez-vous
+                        </li>
+
+                        <li>
+                            Échange vidéo privé
+                        </li>
+
+                        <li>
+                            Suivi et compte rendu médical
+                        </li>
+
+                        <li>
+                            Accès sécurisé à vos informations
+                        </li>
+
+                    </ul>
+
+                    <a href="medecins.html"
+                        class="primary-btn">
+
+                        Découvrir les professionnels
+
+                    </a>
+
+                </div>
+
+                <div class="teleconsultation-visual">
+
+                    <div class="teleconsultation-icon">
+                        📹
+                    </div>
+
+                    <h3>
+                        Votre santé à portée de main
+                    </h3>
+
+                    <p>
+                        Consultez sans avoir à vous déplacer.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PHARMACY PARTNERS -->
+    <section class="pharmacy-partner-section">
+
+        <div class="container">
+
+            <h2>
+                Vous êtes pharmacien ?
+            </h2>
+
+            <p>
+                Rejoignez Health Platform, gérez votre catalogue
+                de médicaments et facilitez les échanges
+                avec vos patients.
+            </p>
+
+            <a href="inscription.html"
+                class="primary-btn">
+
+                Rejoindre Health Platform
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <a href="index.html" class="logo">
+                HEALTH <span>PLATFORM</span>
+            </a>
+
+            <p>
+                © <span data-year>2026</span> Health Platform.
+                Tous droits réservés.
+            </p>
+
+            <p>
+                Une meilleure accessibilité aux soins,
+                grâce au numérique.
+            </p>
+
+            <div class="footer-links">
+                <a href="assistant.html">Assistant IA</a>
+                <a href="medecins.html">Médecins</a>
+                <a href="pharmacies.html">Pharmacies</a>
+                <a href="etablissements.html">Médicaments</a>
+                <a href="suivi.html">Mon suivi</a>
+                <a href="connexion.html">Connexion</a>
+                <a href="inscription.html">Créer un compte</a>
+                <a href="confidentialite.html">Confidentialité</a>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- JAVASCRIPT PARTAGÉ -->
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>

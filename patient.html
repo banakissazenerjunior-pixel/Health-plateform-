@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mon espace patient | Health Platform</title>
+
+    <link rel="stylesheet" href="style.css">
+    <meta name="theme-color" content="#102A43">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23087E8B'/%3E%3Cpath d='M26 14h12v12h12v12H38v12H26V38H14V26h12z' fill='white'/%3E%3C/svg%3E">
+</head>
+
+<body class="patient-dashboard">
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+
+    <div class="dashboard-layout">
+
+        <!-- MENU LATERAL -->
+
+        <aside class="sidebar" id="patientSidebar">
+
+            <a href="index.html" class="logo">
+                Health<span>Platform</span>
+            </a>
+
+            <div class="sidebar-profile">
+                <div class="profile-avatar">P</div>
+                <div>
+                    <strong>Espace Patient</strong>
+                    <small>Mon compte</small>
+                </div>
+            </div>
+
+            <nav class="sidebar-navigation">
+
+                <a href="#overview" class="sidebar-link active">
+                    <span>⌂</span> Tableau de bord
+                </a>
+
+                <a href="#appointments" class="sidebar-link">
+                    <span>▣</span> Mes rendez-vous
+                </a>
+
+                <a href="#establishments" class="sidebar-link">
+                    <span>✚</span> Établissements
+                </a>
+
+                <a href="#medical-record" class="sidebar-link">
+                    <span>▤</span> Mon dossier médical
+                </a>
+
+                <a href="#profile" class="sidebar-link">
+                    <span>♙</span> Mon profil
+                </a>
+
+            </nav>
+
+            <a href="connexion.html" class="sidebar-logout">
+                ↪ Déconnexion
+            </a>
+
+        </aside>
+
+
+        <!-- CONTENU PRINCIPAL -->
+
+        <main id="contenu" class="dashboard-main">
+
+            <!-- BARRE SUPERIEURE -->
+
+            <header class="dashboard-header">
+
+                <button
+                    type="button"
+                    id="patientMenuToggle"
+                    class="dashboard-menu-toggle"
+                    aria-label="Ouvrir le menu"
+                    aria-expanded="false"
+                >
+                    ☰
+                </button>
+
+                <div>
+                    <h2>Mon espace patient</h2>
+                    <p>Votre santé, notre priorité.</p>
+                </div>
+
+                <div class="dashboard-header-right">
+                    <span class="notification-icon">♧</span>
+                    <div class="header-avatar">P</div>
+                </div>
+
+            </header>
+
+
+            <!-- ACCUEIL -->
+
+            <section id="overview" class="dashboard-welcome">
+
+                <div>
+                    <span class="section-tag">
+                        ESPACE PERSONNEL
+                    </span>
+
+                    <h1>Bienvenue sur votre espace !</h1>
+
+                    <p>
+                        Retrouvez facilement vos rendez-vous
+                        et les services de santé disponibles.
+                    </p>
+                </div>
+
+                <a href="medecins.html" class="btn btn-primary">
+                    Prendre rendez-vous
+                </a>
+
+            </section>
+
+
+            <!-- STATISTIQUES -->
+
+            <section class="dashboard-stats">
+
+                <article class="stat-card">
+                    <div class="stat-icon">▣</div>
+                    <p>Total rendez-vous</p>
+                    <h3>00</h3>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-icon">◷</div>
+                    <p>À venir</p>
+                    <h3>00</h3>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-icon">✓</div>
+                    <p>Consultations terminées</p>
+                    <h3>00</h3>
+                </article>
+
+            </section>
+
+
+            <!-- RENDEZ-VOUS -->
+
+            <section id="appointments" class="dashboard-section">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Mes prochains rendez-vous</h2>
+                        <p>Suivez vos consultations programmées.</p>
+                    </div>
+
+                    <a href="#appointments">Voir tout</a>
+                </div>
+
+                <div class="empty-state">
+
+                    <div class="empty-icon">▣</div>
+
+                    <h3>Aucun rendez-vous pour le moment</h3>
+
+                    <p>
+                        Vos prochains rendez-vous apparaîtront
+                        automatiquement dans cette section.
+                    </p>
+
+                    <a href="medecins.html" class="btn btn-primary">
+                        Trouver un médecin
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- ETABLISSEMENTS -->
+
+            <section id="establishments" class="dashboard-section">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Établissements de santé</h2>
+                        <p>Découvrez les professionnels de santé.</p>
+                    </div>
+                </div>
+
+                <div class="establishment-placeholder">
+
+                    <div class="empty-icon">✚</div>
+
+                    <h3>Trouvez votre établissement de santé</h3>
+
+                    <p>
+                        Les hôpitaux, cliniques et cabinets médicaux
+                        partenaires seront bientôt disponibles ici.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- DOSSIER MEDICAL -->
+
+            <section id="medical-record" class="dashboard-section">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Mon dossier médical</h2>
+                        <p>Vos informations médicales personnelles.</p>
+                    </div>
+                </div>
+
+                <div class="empty-state">
+                    <div class="empty-icon">▤</div>
+
+                    <h3>Votre dossier médical</h3>
+
+                    <p>
+                        Vos documents et informations médicales
+                        seront accessibles dans cet espace sécurisé.
+                    </p>
+                </div>
+
+            </section>
+
+
+            <!-- PROFIL -->
+
+            <section id="profile" class="dashboard-section">
+
+                <div class="section-header">
+                    <div>
+                        <h2>Mon profil</h2>
+                        <p>Gérez vos informations personnelles.</p>
+                    </div>
+                </div>
+
+                <div class="profile-placeholder">
+                    <div class="profile-avatar">P</div>
+
+                    <div>
+                        <h3>Profil patient</h3>
+                        <p>Vos informations apparaîtront ici après connexion.</p>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+
+            <footer class="dashboard-footer">
+                <p>
+                    © <span data-year>2026</span> Health Platform. Tous droits réservés.
+                </p>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

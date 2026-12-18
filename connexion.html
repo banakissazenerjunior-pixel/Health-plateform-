@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Connectez-vous à votre espace personnel Health Platform.">
+
+    <title>Connexion | Health Platform</title>
+
+    <link rel="stylesheet" href="style.css">
+    <meta name="theme-color" content="#102A43">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23087E8B'/%3E%3Cpath d='M26 14h12v12h12v12H38v12H26V38H14V26h12z' fill='white'/%3E%3C/svg%3E">
+</head>
+
+<body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+
+    <!-- EN-TETE -->
+    <header class="header">
+        <div class="container header-content">
+
+            <a href="index.html" class="logo">
+                HEALTH <span>PLATFORM</span>
+            </a>
+
+            <button type="button" class="menu-toggle" id="menuToggle"
+                aria-label="Ouvrir le menu" aria-expanded="false"
+                aria-controls="navigation">
+                ☰
+            </button>
+
+            <nav class="navigation" id="navigation" aria-label="Navigation principale">
+                <a href="index.html">Accueil</a>
+                <a href="assistant.html">Assistant IA</a>
+                <a href="medecins.html">Médecins</a>
+                <a href="pharmacies.html">Pharmacies</a>
+                <a href="etablissements.html">Médicaments</a>
+                <a href="suivi.html">Mon suivi</a>
+
+                <a href="connexion.html" class="btn-login">Connexion</a>
+                <a href="inscription.html" class="btn-primary">Créer un compte</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- CONNEXION -->
+    <main id="contenu" class="auth-section">
+
+        <div class="auth-container">
+
+            <div class="auth-intro">
+
+                <span class="section-tag">
+                    BIENVENUE
+                </span>
+
+                <h1>
+                    Heureux de vous retrouver.
+                </h1>
+
+                <p>
+                    Connectez-vous à votre espace patient pour
+                    retrouver vos rendez-vous, consulter votre
+                    historique et accéder aux services de santé.
+                </p>
+
+            </div>
+
+
+            <!-- FORMULAIRE -->
+            <div class="auth-card">
+
+                <div class="auth-heading">
+
+                    <h2>Connexion</h2>
+
+                    <p>
+                        Entrez vos identifiants pour continuer.
+                    </p>
+
+                </div>
+
+
+                <form id="loginForm">
+
+                    <div class="form-group">
+
+                        <label for="loginEmail">
+                            Adresse e-mail
+                        </label>
+
+                        <input
+                            type="email"
+                            id="loginEmail"
+                            name="email"
+                            placeholder="exemple@email.com"
+                            autocomplete="email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="loginPassword">
+                            Mot de passe
+                        </label>
+
+                        <div class="password-wrapper">
+
+                            <input
+                                type="password"
+                                id="loginPassword"
+                                name="password"
+                                placeholder="Votre mot de passe"
+                                autocomplete="current-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                id="toggleLoginPassword"
+                                class="password-toggle"
+                                aria-label="Afficher le mot de passe"
+                            >
+                                Afficher
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="login-options">
+
+                        <label class="remember-option">
+
+                            <input
+                                type="checkbox"
+                                id="rememberMe"
+                            >
+
+                            <span>
+                                Se souvenir de moi
+                            </span>
+
+                        </label>
+
+                        <a href="#" id="forgotPassword">
+                            Mot de passe oublié ?
+                        </a>
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="btn btn-primary btn-full"
+                    >
+                        Se connecter
+                    </button>
+
+                    <p id="loginMessage" role="status"></p>
+
+                </form>
+
+
+                <!-- CREATION DE COMPTE -->
+                <div class="auth-footer">
+
+                    Vous n'avez pas encore de compte ?
+
+                    <a href="inscription.html">
+                        Créer un compte patient
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- PIED DE PAGE -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <a href="index.html" class="logo">
+                HEALTH <span>PLATFORM</span>
+            </a>
+
+            <p>
+                © <span data-year>2026</span> Health Platform.
+                Tous droits réservés.
+            </p>
+
+            <p>
+                Une meilleure accessibilité aux soins,
+                grâce au numérique.
+            </p>
+
+            <div class="footer-links">
+                <a href="assistant.html">Assistant IA</a>
+                <a href="medecins.html">Médecins</a>
+                <a href="pharmacies.html">Pharmacies</a>
+                <a href="etablissements.html">Médicaments</a>
+                <a href="suivi.html">Mon suivi</a>
+                <a href="connexion.html">Connexion</a>
+                <a href="inscription.html">Créer un compte</a>
+                <a href="confidentialite.html">Confidentialité</a>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

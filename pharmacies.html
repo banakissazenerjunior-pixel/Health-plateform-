@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Retrouvez les pharmacies et leurs services au Gabon avec Health Platform.">
+
+    <title>Pharmacies | Health Platform</title>
+
+    <link rel="stylesheet" href="style.css">
+    <meta name="theme-color" content="#102A43">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23087E8B'/%3E%3Cpath d='M26 14h12v12h12v12H38v12H26V38H14V26h12z' fill='white'/%3E%3C/svg%3E">
+</head>
+
+<body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+
+    <!-- EN-TETE -->
+    <header class="header">
+        <div class="container header-content">
+
+            <a href="index.html" class="logo">
+                HEALTH <span>PLATFORM</span>
+            </a>
+
+            <button type="button" class="menu-toggle" id="menuToggle"
+                aria-label="Ouvrir le menu" aria-expanded="false"
+                aria-controls="navigation">
+                ☰
+            </button>
+
+            <nav class="navigation" id="navigation" aria-label="Navigation principale">
+                <a href="index.html">Accueil</a>
+                <a href="assistant.html">Assistant IA</a>
+                <a href="medecins.html">Médecins</a>
+                <a href="pharmacies.html">Pharmacies</a>
+                <a href="etablissements.html">Médicaments</a>
+                <a href="suivi.html">Mon suivi</a>
+
+                <a href="connexion.html" class="btn-login">Connexion</a>
+                <a href="inscription.html" class="btn-primary">Créer un compte</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <main id="contenu">
+
+        <!-- PRESENTATION -->
+        <section class="pharmacy-hero">
+
+            <div class="container">
+
+                <span class="section-label">
+                    VOTRE SANTÉ À PROXIMITÉ
+                </span>
+
+                <h1>
+                    Trouvez une pharmacie
+                    près de chez vous.
+                </h1>
+
+                <p>
+                    Accédez aux informations des pharmacies
+                    et facilitez vos recherches de services
+                    pharmaceutiques au Gabon.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- RECHERCHE -->
+        <section class="pharmacy-search">
+
+            <div class="container">
+
+                <div class="pharmacy-search-box">
+
+                    <h2>Rechercher une pharmacie</h2>
+
+                    <form id="pharmacySearch">
+
+                        <div class="form-group">
+
+                            <label for="pharmacyCity">
+                                Ville
+                            </label>
+
+                            <select id="pharmacyCity">
+
+                                <option value="">
+                                    Toutes les villes
+                                </option>
+
+                                <option value="libreville">
+                                    Libreville
+                                </option>
+
+                                <option value="owendo">
+                                    Owendo
+                                </option>
+<option value="akanda">Akanda</option>
+
+                                <option value="port-gentil">
+                                    Port-Gentil
+                                </option>
+
+                                <option value="franceville">
+                                    Franceville
+                                </option>
+<option value="oyem">Oyem</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="pharmacyName">
+                                Nom de la pharmacie
+                            </label>
+
+                            <input
+                                type="text"
+                                id="pharmacyName"
+                                placeholder="Ex : Pharmacie..."
+                            >
+
+                        </div>
+
+
+                        <button type="submit" class="search-button">
+                            Rechercher
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESULTATS -->
+        <section class="pharmacy-results">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-label">
+                        NOTRE RÉSEAU
+                    </span>
+
+                    <h2>Pharmacies partenaires</h2>
+
+                    <p>
+                        Filtrez par ville ou par nom pour trouver une pharmacie.
+                    </p>
+
+                </div>
+
+
+                <div class="pharmacy-empty" id="pharmacyResults">
+
+                    <div class="pharmacy-icon">✚</div>
+
+                    <h3>Notre réseau se développe</h3>
+
+                    <p>
+                        Les informations des pharmacies partenaires
+                        seront bientôt disponibles.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PARTENARIAT -->
+        <section class="pharmacy-partnership">
+
+            <div class="container">
+
+                <div class="partnership-content">
+
+                    <h2>
+                        Vous êtes pharmacien ?
+                    </h2>
+
+                    <p>
+                        Rejoignez Health Platform et donnez
+                        plus de visibilité à votre pharmacie.
+                    </p>
+
+                    <a href="mailto:contact@healthplatform.ga"
+                       class="contact-button">
+                        Devenir partenaire
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIED DE PAGE -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <a href="index.html" class="logo">
+                HEALTH <span>PLATFORM</span>
+            </a>
+
+            <p>
+                © <span data-year>2026</span> Health Platform.
+                Tous droits réservés.
+            </p>
+
+            <p>
+                Une meilleure accessibilité aux soins,
+                grâce au numérique.
+            </p>
+
+            <div class="footer-links">
+                <a href="assistant.html">Assistant IA</a>
+                <a href="medecins.html">Médecins</a>
+                <a href="pharmacies.html">Pharmacies</a>
+                <a href="etablissements.html">Médicaments</a>
+                <a href="suivi.html">Mon suivi</a>
+                <a href="connexion.html">Connexion</a>
+                <a href="inscription.html">Créer un compte</a>
+                <a href="confidentialite.html">Confidentialité</a>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

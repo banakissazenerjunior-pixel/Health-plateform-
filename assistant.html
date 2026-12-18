@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assistant IA - Health Platform</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="theme-color" content="#102A43">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23087E8B'/%3E%3Cpath d='M26 14h12v12h12v12H38v12H26V38H14V26h12z' fill='white'/%3E%3C/svg%3E">
+</head>
+<body class="assistant-page">
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+
+    <header class="header">
+        <div class="container header-content">
+
+            <a href="index.html" class="logo">
+                HEALTH <span>PLATFORM</span>
+            </a>
+
+            <button type="button" class="menu-toggle" id="menuToggle"
+                aria-label="Ouvrir le menu" aria-expanded="false"
+                aria-controls="navigation">
+                ☰
+            </button>
+
+            <nav class="navigation" id="navigation" aria-label="Navigation principale">
+                <a href="index.html">Accueil</a>
+                <a href="assistant.html">Assistant IA</a>
+                <a href="medecins.html">Médecins</a>
+                <a href="pharmacies.html">Pharmacies</a>
+                <a href="etablissements.html">Médicaments</a>
+                <a href="suivi.html">Mon suivi</a>
+
+                <a href="connexion.html" class="btn-login">Connexion</a>
+                <a href="inscription.html" class="btn-primary">Créer un compte</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main id="contenu" class="assistant-container">
+
+        <section class="assistant-intro">
+            <div class="assistant-icon">✚</div>
+            <h1>Assistant Santé IA</h1>
+            <p>
+                Votre assistant intelligent pour mieux comprendre
+                les informations générales sur la santé.
+            </p>
+        </section>
+
+        <p class="emergency-banner" role="note">
+            <strong>Urgence ?</strong> Difficulté à respirer, douleur dans la poitrine, perte de connaissance, saignement important… Ne passez pas par ce chat : rendez-vous immédiatement aux urgences les plus proches.
+        </p>
+
+        <section class="chat-box">
+
+            <div class="chat-header">
+                <span>Assistant Health AI</span>
+                <span class="status">● En ligne</span>
+            </div>
+
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot">
+                    Bonjour ! 👋 Bienvenue sur Health Platform.
+                    Comment puis-je vous aider aujourd'hui ?
+                </div>
+            </div>
+
+            <form id="chatForm" class="chat-input">
+                <input
+                    type="text"
+                    id="userMessage"
+                    placeholder="Posez votre question..."
+                    autocomplete="off"
+                    required
+                >
+                <button type="submit">Envoyer</button>
+            </form>
+
+        </section>
+
+        <p class="medical-warning">
+            ⚠️ Cet assistant fournit des informations générales.
+            Il ne remplace pas une consultation médicale.
+            En cas d'urgence, contactez immédiatement les services
+            médicaux.
+        </p>
+
+    </main>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

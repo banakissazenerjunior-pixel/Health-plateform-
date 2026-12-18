@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Trouvez des professionnels de santé au Gabon avec Health Platform.">
+
+    <title>Médecins | Health Platform</title>
+
+    <link rel="stylesheet" href="style.css">
+    <meta name="theme-color" content="#102A43">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23087E8B'/%3E%3Cpath d='M26 14h12v12h12v12H38v12H26V38H14V26h12z' fill='white'/%3E%3C/svg%3E">
+</head>
+
+<body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+
+    <!-- EN-TETE -->
+    <header class="header">
+        <div class="container header-content">
+
+            <a href="index.html" class="logo">
+                HEALTH <span>PLATFORM</span>
+            </a>
+
+            <button type="button" class="menu-toggle" id="menuToggle"
+                aria-label="Ouvrir le menu" aria-expanded="false"
+                aria-controls="navigation">
+                ☰
+            </button>
+
+            <nav class="navigation" id="navigation" aria-label="Navigation principale">
+                <a href="index.html">Accueil</a>
+                <a href="assistant.html">Assistant IA</a>
+                <a href="medecins.html">Médecins</a>
+                <a href="pharmacies.html">Pharmacies</a>
+                <a href="etablissements.html">Médicaments</a>
+                <a href="suivi.html">Mon suivi</a>
+
+                <a href="connexion.html" class="btn-login">Connexion</a>
+                <a href="inscription.html" class="btn-primary">Créer un compte</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <main id="contenu">
+
+        <!-- PRESENTATION -->
+        <section class="doctors-hero">
+
+            <div class="container">
+
+                <span class="section-label">
+                    VOTRE SANTÉ, NOTRE PRIORITÉ
+                </span>
+
+                <h1>
+                    Trouvez un professionnel
+                    de santé.
+                </h1>
+
+                <p>
+                    Découvrez les professionnels de santé
+                    et facilitez votre accès aux consultations
+                    médicales au Gabon.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- RECHERCHE -->
+        <section class="search-section">
+
+            <div class="container">
+
+                <div class="search-box">
+
+                    <h2>Rechercher un médecin</h2>
+
+                    <form id="doctorSearch">
+
+                        <div class="form-group">
+
+                            <label for="specialty">
+                                Spécialité médicale
+                            </label>
+
+                            <select id="specialty">
+                                <option value="">Toutes les spécialités</option>
+                                <option value="generaliste">Médecine générale</option>
+                                <option value="pediatre">Pédiatrie</option>
+                                <option value="cardiologue">Cardiologie</option>
+                                <option value="dentiste">Dentisterie</option>
+                                <option value="dermatologue">Dermatologie</option>
+                                <option value="gynecologue">Gynécologie</option>
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="location">
+                                Ville
+                            </label>
+
+                            <select id="location">
+                                <option value="">Toutes les villes</option>
+                                <option value="libreville">Libreville</option>
+                                <option value="owendo">Owendo</option>
+<option value="akanda">Akanda</option>
+                                <option value="port-gentil">Port-Gentil</option>
+                                <option value="franceville">Franceville</option>
+<option value="oyem">Oyem</option>
+                            </select>
+
+                        </div>
+
+
+                        <button type="submit" class="search-button">
+                            Rechercher
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESULTATS -->
+        <section class="doctors-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-label">
+                        NOS PROFESSIONNELS
+                    </span>
+
+                    <h2>Les médecins disponibles</h2>
+
+                    <p>
+                        Filtrez par spécialité et par ville pour trouver un professionnel.
+                    </p>
+
+                </div>
+
+
+                <div class="doctors-empty" id="doctorsResults">
+
+                    <div class="empty-icon">⚕</div>
+
+                    <h3>Notre réseau se construit</h3>
+
+                    <p>
+                        Les profils des professionnels de santé
+                        partenaires seront bientôt disponibles
+                        sur Health Platform.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INFORMATION -->
+        <section class="information-section">
+
+            <div class="container information-content">
+
+                <h2>Vous êtes professionnel de santé ?</h2>
+
+                <p>
+                    Rejoignez Health Platform et facilitez
+                    l'accès des patients à vos services.
+                </p>
+
+                <a href="mailto:contact@healthplatform.ga"
+                   class="contact-button">
+                    Nous contacter
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIED DE PAGE -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <a href="index.html" class="logo">
+                HEALTH <span>PLATFORM</span>
+            </a>
+
+            <p>
+                © <span data-year>2026</span> Health Platform.
+                Tous droits réservés.
+            </p>
+
+            <p>
+                Une meilleure accessibilité aux soins,
+                grâce au numérique.
+            </p>
+
+            <div class="footer-links">
+                <a href="assistant.html">Assistant IA</a>
+                <a href="medecins.html">Médecins</a>
+                <a href="pharmacies.html">Pharmacies</a>
+                <a href="etablissements.html">Médicaments</a>
+                <a href="suivi.html">Mon suivi</a>
+                <a href="connexion.html">Connexion</a>
+                <a href="inscription.html">Créer un compte</a>
+                <a href="confidentialite.html">Confidentialité</a>
+            </div>
+
+        </div>
+    </footer>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

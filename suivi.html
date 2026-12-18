@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Consultez votre suivi de santé avec Health Platform.">
+
+    <title>Mon suivi | Health Platform</title>
+
+    <link rel="stylesheet" href="style.css">
+    <meta name="theme-color" content="#102A43">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23087E8B'/%3E%3Cpath d='M26 14h12v12h12v12H38v12H26V38H14V26h12z' fill='white'/%3E%3C/svg%3E">
+</head>
+
+<body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+
+    <!-- EN-TETE -->
+    <header class="header">
+        <div class="container header-content">
+
+            <a href="index.html" class="logo">
+                HEALTH <span>PLATFORM</span>
+            </a>
+
+            <button type="button" class="menu-toggle" id="menuToggle"
+                aria-label="Ouvrir le menu" aria-expanded="false"
+                aria-controls="navigation">
+                ☰
+            </button>
+
+            <nav class="navigation" id="navigation" aria-label="Navigation principale">
+                <a href="index.html">Accueil</a>
+                <a href="assistant.html">Assistant IA</a>
+                <a href="medecins.html">Médecins</a>
+                <a href="pharmacies.html">Pharmacies</a>
+                <a href="etablissements.html">Médicaments</a>
+                <a href="suivi.html">Mon suivi</a>
+
+                <a href="connexion.html" class="btn-login">Connexion</a>
+                <a href="inscription.html" class="btn-primary">Créer un compte</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <main id="contenu">
+
+        <!-- PRESENTATION -->
+        <section class="tracking-hero">
+
+            <div class="container">
+
+                <span class="section-label">
+                    VOTRE ESPACE PERSONNEL
+                </span>
+
+                <h1>
+                    Prenez soin de votre santé,
+                    au quotidien.
+                </h1>
+
+                <p>
+                    Retrouvez vos rendez-vous, vos rappels
+                    et vos informations de suivi médical
+                    au même endroit.
+                </p>
+
+                <a href="#tracking-dashboard" class="tracking-button">
+                    Consulter mon suivi
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- TABLEAU DE BORD -->
+        <section class="tracking-dashboard section"
+                 id="tracking-dashboard">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-label">
+                        MON ESPACE SANTÉ
+                    </span>
+
+                    <h2>Mon tableau de bord</h2>
+
+                    <p>
+                        Retrouvez les principales informations
+                        de votre parcours de santé.
+                    </p>
+
+                </div>
+
+
+                <div class="tracking-grid">
+
+                    <!-- RENDEZ-VOUS -->
+                    <article class="tracking-card">
+
+                        <div class="tracking-icon">📅</div>
+
+                        <h3>Mes rendez-vous</h3>
+
+                        <p>
+                            Consultez vos prochains rendez-vous
+                            médicaux et votre historique.
+                        </p>
+
+                        <span class="tracking-status">
+                            Aucun rendez-vous enregistré
+                        </span>
+
+                    </article>
+
+
+                    <!-- DOSSIER MEDICAL -->
+                    <article class="tracking-card">
+
+                        <div class="tracking-icon">📋</div>
+
+                        <h3>Mon dossier médical</h3>
+
+                        <p>
+                            Retrouvez vos informations médicales
+                            et vos documents de santé.
+                        </p>
+
+                        <span class="tracking-status">
+                            Espace en préparation
+                        </span>
+
+                    </article>
+
+
+                    <!-- RAPPELS -->
+                    <article class="tracking-card">
+
+                        <div class="tracking-icon">🔔</div>
+
+                        <h3>Mes rappels</h3>
+
+                        <p>
+                            Gérez vos rappels de rendez-vous
+                            et vos suivis personnels.
+                        </p>
+
+                        <span class="tracking-status">
+                            Aucun rappel enregistré
+                        </span>
+
+                    </article>
+
+
+                    <!-- HISTORIQUE -->
+                    <article class="tracking-card">
+
+                        <div class="tracking-icon">📊</div>
+
+                        <h3>Mon historique</h3>
+
+                        <p>
+                            Consultez l'historique de vos
+                            activités et de votre parcours de santé.
+                        </p>
+
+                        <span class="tracking-status">
+                            Historique en préparation
+                        </span>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONFIDENTIALITE -->
+        <section class="tracking-privacy">
+
+            <div class="container">
+
+                <div class="privacy-content">
+
+                    <div class="privacy-icon">🔒</div>
+
+                    <h2>Vos données de santé sont précieuses.</h2>
+
+                    <p>
+                        Health Platform accorde une importance
+                        particulière à la confidentialité et à
+                        la protection de vos informations personnelles.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- AIDE -->
+        <section class="tracking-help">
+
+            <div class="container">
+
+                <h2>Besoin d'accompagnement ?</h2>
+
+                <p>
+                    Notre équipe pourra vous accompagner
+                    dans l'utilisation de votre espace santé.
+                </p>
+
+                <a href="mailto:contact@healthplatform.ga"
+                   class="tracking-button">
+                    Contacter notre équipe
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIED DE PAGE -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <a href="index.html" class="logo">
+                HEALTH <span>PLATFORM</span>
+            </a>
+
+            <p>
+                © <span data-year>2026</span> Health Platform.
+                Tous droits réservés.
+            </p>
+
+            <p>
+                Une meilleure accessibilité aux soins,
+                grâce au numérique.
+            </p>
+
+            <div class="footer-links">
+                <a href="assistant.html">Assistant IA</a>
+                <a href="medecins.html">Médecins</a>
+                <a href="pharmacies.html">Pharmacies</a>
+                <a href="etablissements.html">Médicaments</a>
+                <a href="suivi.html">Mon suivi</a>
+                <a href="connexion.html">Connexion</a>
+                <a href="inscription.html">Créer un compte</a>
+                <a href="confidentialite.html">Confidentialité</a>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
